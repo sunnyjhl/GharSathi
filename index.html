@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GharSathi - Connect with Daily Wage Workers</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🏠</div>
+                GharSathi
+            </a>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="workers.html">Workers</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Find Reliable Workers for Your Home</h1>
+                <p>Connect with skilled daily wage workers - Plumbers, Electricians, Painters, and Helpers. Quality service at your fingertips.</p>
+                
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <div class="search-box">
+                        <select id="searchCategory">
+                            <option value="">All Categories</option>
+                            <option value="plumber">Plumber</option>
+                            <option value="electrician">Electrician</option>
+                            <option value="painter">Painter</option>
+                            <option value="helper">Helper</option>
+                        </select>
+                        <button type="button" id="searchBtn">Search Workers</button>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 2rem;">
+                    <a href="register.html" class="btn btn-secondary">Register as Worker</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose GharSathi?</h2>
+                <p>We bridge the gap between skilled workers and customers who need their services.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Easy Search</h3>
+                    <p>Find the right worker quickly with our simple search and filter options.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>Verified Workers</h3>
+                    <p>All registered workers are verified for their skills and experience.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Quick Response</h3>
+                    <p>Get connected with workers instantly based on your requirements.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Fair Pricing</h3>
+                    <p>Transparent pricing with no hidden charges for quality service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>Browse workers by their skill category</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-category="plumber">
+                    <div class="icon">🔧</div>
+                    <h3>Plumber</h3>
+                    <p>Pipe fitting, repairs & installations</p>
+                </div>
+                <div class="category-card" data-category="electrician">
+                    <div class="icon">💡</div>
+                    <h3>Electrician</h3>
+                    <p>Wiring, repairs & electrical work</p>
+                </div>
+                <div class="category-card" data-category="painter">
+                    <div class="icon">🎨</div>
+                    <h3>Painter</h3>
+                    <p>Interior & exterior painting</p>
+                </div>
+                <div class="category-card" data-category="helper">
+                    <div class="icon">🛠️</div>
+                    <h3>Helper</h3>
+                    <p>General assistance & labor work</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="background: var(--primary-color); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="margin-bottom: 1rem;">Are You a Skilled Worker?</h2>
+            <p style="margin-bottom: 2rem; opacity: 0.9;">Register with us and get connected with customers who need your services.</p>
+            <a href="register.html" class="btn btn-secondary" style="border-color: white; color: white;">Register Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>GharSathi</h3>
+                    <p>Connecting daily wage workers with customers who need their skills. Building bridges, creating opportunities.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="workers.html">Workers</a></li>
+                        <li><a href="register.html">Register</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="workers.html?category=plumber">Plumber</a></li>
+                        <li><a href="workers.html?category=electrician">Electrician</a></li>
+                        <li><a href="workers.html?category=painter">Painter</a></li>
+                        <li><a href="workers.html?category=helper">Helper</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li>📍 India</li>
+                        <li>📞 +91 1234567890</li>
+                        <li>✉️ info@ghar-sathi.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GharSathi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
